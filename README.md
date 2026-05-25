@@ -138,15 +138,10 @@ If one model is rate-limited, the next is tried automatically.
 
 ## 🚢 Deployment
 
-### Deploy to Vercel (Recommended)
+### Deployed on Vercel
 
-1. Push your code to GitHub
-2. Go to [vercel.com](https://vercel.com) and import your repo
-3. Add environment variable: `VITE_OPENROUTER_KEY` = your key
-4. Click **Deploy**
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Rizzviii/CodeSage-AI)
-
+ https://codesage-ai-jet.vercel.app/ 
+ 
 ### Build for Production
 
 ```bash
