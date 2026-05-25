@@ -13,18 +13,13 @@
 
 ## 📸 Screenshots
 
-> _Screenshots coming soon — add yours here!_
-
-<!-- Replace the lines below with your actual screenshots -->
 | Landing Page | Main Tool |
-|---|---|
-| ![Landing Page](screenshots/landing.png) | ![Main Tool](screenshots/tool.png) |
+<img width="1918" height="984" alt="image" src="https://github.com/user-attachments/assets/9568c11d-77b9-49de-a923-b856b05c3fa8" />
 
 | Dark Mode | Light Mode |
-|---|---|
-| ![Dark Mode](screenshots/dark.png) | ![Light Mode](screenshots/light.png) |
+<img width="1918" height="989" alt="image" src="https://github.com/user-attachments/assets/b12e93db-0961-4e79-ab14-e098946b2577" />
 
----
+<img width="1915" height="993" alt="image" src="https://github.com/user-attachments/assets/6d24c6ca-7bce-48f3-9460-f8ca3a9f32bb" />
 
 ## ✨ Features
 
