@@ -94,8 +94,6 @@ VITE_OPENROUTER_KEY=your_openrouter_api_key_here
 
 Get your free API key at [openrouter.ai/keys](https://openrouter.ai/keys).
 
-> ⚠️ **Never commit your `.env` file.** It is already listed in `.gitignore`.
-
 ---
 
 ## 🏗️ Project Structure
@@ -140,7 +138,7 @@ If one model is rate-limited, the next is tried automatically.
 
 ### Deployed on Vercel
 
- https://codesage-ai-jet.vercel.app/ 
+ https://www.code-sage.app
  
 ### Build for Production
 
